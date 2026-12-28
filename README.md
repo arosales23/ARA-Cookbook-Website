@@ -1,11 +1,14 @@
 # Cookbook Website Prototype Showcase
 
 ## Overview
+Quick disclaimer: this whole website can change as you see fit. Please let me know what you would like changed. Feel free to be as picky as you like (especially with the colors). This is also being run locally, so depending on what you want on the page, some things may need to be changed for the online version. <br>
+I don't know how long this link works for, but this should allow you to visit the site to review it yourself:
+https://jm4ttc0f-5173.use2.devtunnels.ms/
 
-## Pages
+## Pages:
 Currently, the pages on this site are: <br>
 <b>
-Home <br>
+<br>Home <br>
 About <br>
 Recipes <br>
 Location <br>
@@ -16,31 +19,41 @@ Settings <br>
 FAQ <br>
 Privacy Policy <br>
 Terms & Conditions <br>
-404 Page Not Found
-</b>
+404 Page Not Found <br> </b>
+The website uses mostly soft colors <br> 
+You can decide which pages you want to keep, remove, or change <br>
+You can also decide if you would like to change the positions of content on each page
 
-### Home Page
+### Navigation Bar:
+<figure>
+  <figurecaption>Navigation Bar</figurecaption>
+  <img src="navigation-bar.png">
+</figure>
 
-### About Page
+### Footer:
 
-### Recipes Page
+### Home Page:
 
-### Location Page
+### About Page:
 
-### Shop Page
+### Recipes Page:
 
-### Payment Page
+### Location Page:
 
-### Contact Page
+### Shop Page:
 
-### Settings
+### Payment Page:
 
-### FAQ Page
+### Contact Page:
 
-### Privacy Policy Page
+### Settings:
 
-### Terms & Conditions Page
+### FAQ Page:
 
-### Page Not Found
+### Privacy Policy Page:
 
-### Footer Social Media Links
+### Terms & Conditions Page:
+
+### Page Not Found:
+
+### Footer Social Media Links:
