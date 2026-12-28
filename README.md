@@ -29,13 +29,17 @@ You can also decide if you would like to change the positions of content on each
 So far, the only pages in the navigation bar are the Home, About, Recipes, Location, Shop, Payment, Contact, and Settings pages
 
 ## Footer:
-<img scr="footer.png"> <br>
+<img scr="footer-section.png"> <br>
 The footer includes functional social media links and leads to the FAQ, Privacy Policy, and Terms & Conditions pages, along with a Copyright tag
 
 ## Home Page:
 ### Hero Section:
 <img src="home-hero-section.png"> <br>
 The Hero section includes the name of the Cookbook and a tagline. The 'View Recipes' button will lead the user to the Recipes page.
+
+### Welcome Section
+<img src="home-welcome-section"> <br>
+The Welcome section could include a brief description of the Cookbook, the background of the cookbook, the people behind it, or whatever else comes to mind. It can be as long or as short as desired
 
 ## About Page:
 
