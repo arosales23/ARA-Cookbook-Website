@@ -24,36 +24,37 @@ The website uses mostly soft colors <br>
 You can decide which pages you want to keep, remove, or change <br>
 You can also decide if you would like to change the positions of content on each page
 
-### Navigation Bar:
-<figure>
-  <figurecaption>Navigation Bar</figurecaption>
-  <img src="navigation-bar.png">
-</figure>
+## Navigation Bar:
+<img src="navigation-bar.png"> <br>
+So far, the only pages in the navigation bar are the Home, About, Recipes, Location, Shop, Payment, Contact, and Settings pages
 
-### Footer:
+## Footer:
+<img scr="footer.png"> <br>
+The footer includes functional social media links and leads to the FAQ, Privacy Policy, and Terms & Conditions pages, along with a Copyright tag
 
-### Home Page:
+## Home Page:
+### Hero Section:
 
-### About Page:
+## About Page:
 
-### Recipes Page:
+## Recipes Page:
 
-### Location Page:
+## Location Page:
 
-### Shop Page:
+## Shop Page:
 
-### Payment Page:
+## Payment Page:
 
-### Contact Page:
+## Contact Page:
 
-### Settings:
+## Settings:
 
-### FAQ Page:
+## FAQ Page:
 
-### Privacy Policy Page:
+## Privacy Policy Page:
 
-### Terms & Conditions Page:
+## Terms & Conditions Page:
 
-### Page Not Found:
+## Page Not Found:
 
-### Footer Social Media Links:
+## Footer Social Media Links:
