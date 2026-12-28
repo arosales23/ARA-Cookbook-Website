@@ -34,6 +34,8 @@ The footer includes functional social media links and leads to the FAQ, Privacy 
 
 ## Home Page:
 ### Hero Section:
+<img src="home-hero-section.png"> <br>
+The Hero section includes the name of the Cookbook and a tagline. The 'View Recipes' button will lead the user to the Recipes page.
 
 ## About Page:
 
