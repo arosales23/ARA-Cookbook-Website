@@ -1,3 +1,5 @@
+
+https://github.com/user-attachments/assets/b79174d1-d4e8-4000-8645-5a3053bf47ea
 # Cookbook Website Prototype Showcase
 
 ## Overview
@@ -74,7 +76,7 @@ The review now appears at the top of the section in the carousel
 <br>
 <br>
 
-home-review-section-review-scroll.mp4 <br>
+Uploading home-review-section-review-scroll.mp4… <br>
 The top section is a carousel that scrolls automatically after 5 seconds (since this is only local code, the test review will disappear and only preloaded reviews will remain after a session refresh)
 
 ### Newsletter Section:
