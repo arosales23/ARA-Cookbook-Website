@@ -50,6 +50,14 @@ The Features section includes points that describe what makes this cookbook diff
 <img src="home-reviews-section.png" alt="Reviews Section"> <br>
 A reader of the cookbook can enter a review if they would like to rate the book
 
+<img src="home-review-section-input.png" alt="Entering information into review form"> <br>
+The user puts in their information
+
+<img src="home-review-section-success.png" alt="Success message after entering information"> <br>
+The form displays a success message after the user enters their information
+
+<img src="home-review-section-success-scroll.png" alt="The review now appears in the carousel"> <br>
+The review now appears at the top of the section in the carousel
 
 
 ### Newsletter Section:
