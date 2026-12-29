@@ -59,6 +59,10 @@ The form displays a success message after the user enters their information
 <img src="home-review-section-success-scroll.png" alt="The review now appears in the carousel"> <br>
 The review now appears at the top of the section in the carousel
 
+home-review-section-review-scroll.mp4 <br>
+The top section is a carousel that scrolls automatically after 5 seconds (since this is only local code, the test review will disappear and only preloaded reviews will remain after a session refresh)
+
+<img src="" alt="">
 
 ### Newsletter Section:
 
