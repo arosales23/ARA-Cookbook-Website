@@ -124,10 +124,11 @@ Person 3's description
 
 ## Location Page:
 <img src="location-section.png" alt="Location Page"> <br>
-This page is also heavily dependent on how you would like it to be. On this current page, there is an address, the hours of where the book will be sold, an interactive map, and written instructions. If wanted, there could be a link that takes the user to the shop information instead
+This page also depends heavily on how you want it. On this current page, there is an address, the hours of where the book will be sold, an interactive map, and written instructions. If wanted, there could be a link that takes the user to the shop information instead
 
 ## Shop Page:
-
+<img src="shop-section" alt="Shop Page"> <br>
+If you would also like to sell the book online, this page will have a more in-depth description of the cookbook. Here, the user can add to cart and go to the "Payment' page
 
 ## Payment Page:
 
