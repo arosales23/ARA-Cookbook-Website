@@ -74,7 +74,7 @@ The review now appears at the top of the section in the carousel
 <br>
 <br>
 
-https://github.com/user-attachments/assets/723c2bd6-823d-4d90-adde-35db814bb7c4 <br>
+https://github.com/user-attachments/assets/6dff16f0-02aa-47ab-bc02-0a2b914e748c <br>
 The top section is a carousel that scrolls automatically after 5 seconds (since this is only local code, the test review will disappear and only preloaded reviews will remain after a session refresh)
 
 ### Newsletter Section:
@@ -121,22 +121,34 @@ Person 3's description
 
 ## Recipes Page:
 
+
 ## Location Page:
+<img src="location-section.png" alt="Location Page"> <br>
+This page is also heavily dependent on how you would like it to be. On this current page, there is an address, the hours of where the book will be sold, an interactive map, and written instructions. If wanted, there could be a link that takes the user to the shop information instead
 
 ## Shop Page:
 
+
 ## Payment Page:
+
 
 ## Contact Page:
 
+
 ## Settings:
+
 
 ## FAQ Page:
 
+
 ## Privacy Policy Page:
+
 
 ## Terms & Conditions Page:
 
+
 ## Page Not Found:
 
+
 ## Footer Social Media Links:
+
