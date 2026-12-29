@@ -20,6 +20,7 @@ FAQ <br>
 Privacy Policy <br>
 Terms & Conditions <br>
 404 Page Not Found <br> </b>
+<br>
 The website uses mostly soft colors <br> 
 You can decide which pages you want to keep, remove, or change <br>
 You can also decide if you would like to change the positions of content on each page
@@ -95,7 +96,28 @@ Success message after entering valid information
 <img src="newsletter-confirmation-email.png" alt="Email confirming success"> <br>
 Email that is sent showing that a person has subscribed (since this is only a prototype, this is just a basic program that confirms that forms submit correctly)
 
-## About Page:
+
+
+## About Page (Screen size at 67% for better viewability):
+<img src="about-section.png" alt="About Page"> <br>
+The About page can have a deeper description of the cookbook, the background or inspiration of the cookbook, and the vison/mission of the cookbook <br>
+You can also add descriptions of the team members so website viewers can get to know the people behind it <br>
+Pressing the 'Read More' button opens a popup that has a different picture and a more in-depth description of each person (each popup has a different picture and description)
+<br>
+<br>
+
+<img src="about-section-popup1.png" alt="Person 1's Description"> <br>
+Person 1's description
+<br>
+<br>
+
+<img src="about-section-popup2.png" alt="Person 2's Description"> <br>
+Person 2's biography
+<br>
+<br>
+
+<img src="about-section-popup3.png" alt="Person 3's Description"> <br>
+Person 3's description
 
 ## Recipes Page:
 
