@@ -25,7 +25,7 @@ You can decide which pages you want to keep, remove, or change <br>
 You can also decide if you would like to change the positions of content on each page
 
 ## Navigation Bar:
-<img src="navigation-bar.png"> <br>
+<img src="navigation-bar.png" alt="Navigation Bar"> <br>
 So far, the only pages in the navigation bar are the Home, About, Recipes, Location, Shop, Payment, Contact, and Settings pages
 
 ## Footer:
@@ -33,13 +33,26 @@ So far, the only pages in the navigation bar are the Home, About, Recipes, Locat
 The footer includes functional social media links and leads to the FAQ, Privacy Policy, and Terms & Conditions pages, along with a Copyright tag
 
 ## Home Page:
-### Hero Section:
-<img src="home-hero-section.png"> <br>
-The Hero section includes the name of the Cookbook and a tagline. The 'View Recipes' button will lead the user to the Recipes page.
 
-### Welcome Section
-<img src="home-welcome-section"> <br>
+### Hero Section:
+<img src="home-hero-section.png" alt="Hero Section"> <br>
+The Hero section includes the name of the Cookbook and a tagline/slogan. The 'View Recipes' button will lead the user to the Recipes page.
+
+### Welcome Section:
+<img src="home-welcome-section.png" alt="Welcome Section"> <br>
 The Welcome section could include a brief description of the Cookbook, the background of the cookbook, the people behind it, or whatever else comes to mind. It can be as long or as short as desired
+
+### Features Section:
+<img src="home-features-section.png" alt="Features Section"> <br>
+The Features section includes points that describe what makes this cookbook different than the others, or just simply what makes it special.
+
+### Reviews Section (Screen size at 75% to increase visibility):
+<img src="home-reviews-section.png" alt="Reviews Section"> <br>
+A reader of the cookbook can enter a review if they would like to rate the book
+
+
+
+### Newsletter Section:
 
 ## About Page:
 
