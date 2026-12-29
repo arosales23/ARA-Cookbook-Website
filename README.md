@@ -1,5 +1,3 @@
-
-https://github.com/user-attachments/assets/b79174d1-d4e8-4000-8645-5a3053bf47ea
 # Cookbook Website Prototype Showcase
 
 ## Overview
@@ -76,7 +74,7 @@ The review now appears at the top of the section in the carousel
 <br>
 <br>
 
-Uploading home-review-section-review-scroll.mp4… <br>
+<video src="home-review-section-review-scroll.mp4" alt="Video"></video> <br>
 The top section is a carousel that scrolls automatically after 5 seconds (since this is only local code, the test review will disappear and only preloaded reviews will remain after a session refresh)
 
 ### Newsletter Section:
@@ -95,7 +93,10 @@ Success message after entering valid information
 <br>
 <br>
 
-<img src="newsletter-confirmation-email.png" alt="Email confirming success"> <br>
+<img src="newsletter-confirmation-email.png" alt="Email confirming success"> 
+
+
+https://github.com/user-attachments/assets/723c2bd6-823d-4d90-adde-35db814bb7c4 <br>
 Email that is sent showing that a person has subscribed (since this is only a prototype, this is just a basic program that confirms that forms submit correctly)
 
 
