@@ -169,8 +169,32 @@ On success, there will be a success message displayed at the bottom of the page 
 <br>
 <br>
 
-## Contact Page:
+## Contact Page (Screen size at 75% for better viewability):
+The Contact page will be used if anyone has any questions <br>
 
+### Contact Form
+<img src="contact-section.png" alt="Contact Form"> <br>
+If the visitor has any questions, they can enter their name, the email they want to be contacted at, and their message
+<br>
+<br>
+
+### Contact Form Errors
+<img src="contact-section-errors.png" alt="Contact Errors"> <br>
+If the user enters wrong information (such as numbers in the name or an invalid email format), there will be errors. The form will be unable to be submitted until each section is filled in correctly
+<br>
+<br>
+
+### Form Success
+<img src="contact-section-success.png" alt="Success"> <br>
+When the user successfully inserts the prompted information, there will be a success message confirming that their query has been sent
+<br>
+<br>
+
+### Email
+<img src="contact-confirmation-email.png" alt="Email Confirmation"> <br>
+Whenever a user submits the contact form, the person responsible for handling queries will receive an email stating that someone has a question
+<br>
+<br>
 
 ## Settings:
 
