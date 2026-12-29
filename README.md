@@ -197,8 +197,51 @@ Whenever a user submits the contact form, the person responsible for handling qu
 <br>
 
 ## Settings (Screen size at 50% to view all content):
+<img src="settings.png" alt="Settings Page"> <br>
 
-###
+### Themes:
+<img src="settings-themes.png" alt="Theme Selection"> <br>
+The visitor will be able to change how they want the site to be displayed on their end
+<br>
+<br>
+
+<img src="settings-theme-dark.png" alt="Dark Mode"> <br>
+<img src="settings-theme-warm.png" alt="Warm"> <br>
+<img src="settings-theme-cool.png" alt="Cool"> <br>
+<img src="settings-theme-highcontrast.png" alt="High Contrast"> <br>
+<img src="settings-theme-sepia.png" alt="sepia"> <br>
+<br>
+
+### Text Size:
+The user would also be able to change their text size (medium is the default)
+<br>
+<br>
+<img src="settings-text-small.png" alt="Small Text"> <br>
+<img src="settings-text-large.png" alt="Large Text"> <br>
+<br>
+
+### Reduce Motion:
+Checking the 'Reduce Motion' checkmark will turn off animations throughout the site, such as the fade in/out in the review carousel
+<br>
+<br>
+
+### Favorite Recipes:
+<img src="settings-favorite-recipes.png" alt="Favorites Section"> <br>
+The user's favorited recipes will show up here (this function will also be heavily dependent on how/if you want the 'Recipes' page
+<br>
+<br>
+
+#### Remove Favorite:
+<img src="settings-favorite-recipes-popup.png" alt="Removing Favorite"> <br>
+If the user wants to unfavorite a recipe, pressing 'Remove' will show a popup to confirm removal. Pressing remove again will remove the recipe from favorites
+<br>
+<br>
+
+#### Viewing Favorites:
+<img src="settings-favorite-recipes-view.png" alt="Viewing Favorites"> <br>
+If the user presses 'View Recipe', they will be taken to the 'Recipes' page. Then, the site will auto-scroll to the recipe and highlight it so the user can find it easily
+<br>
+<br>
 
 ## FAQ Page:
 
