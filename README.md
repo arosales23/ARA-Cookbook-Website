@@ -169,37 +169,37 @@ If you would also like to sell the book online, this page will have a more in-de
 If the book can be bought online, here is where website visitors can buy it: <br>
 
 ### Cart & Shipping Information:
-<img src="checkout-section-cart+shipping.png" alt="Cart & Shipping Information Sections"> <br>
+<img src="Payment Page/checkout-section-cart+shipping.png" alt="Cart & Shipping Information Sections"> <br>
 In this section, the user can see their cart (currently with placeholders) where they can add or remove the quantity of books and a box where they can input their shipping information. In this prototype, the address input has autocomplete that when clicked, all other fields are filled automatically
 <br>
 <br>
 
 #### Address Errors:
-<img src="checkout-section-address-errors.png" alt="Address Errors"> <br>
+<img src="Payment Page/checkout-section-address-errors.png" alt="Address Errors"> <br>
 When the visitor chooses to manually input their information, they will receive errors if they enter any unexpected values
 <br>
 <br>
 
 ### Shipping Methods & Payment Options:
-<img src="checkout-section-shipping+payment.png" alt="Shipping Methods & Payment Options"> <br>
+<img src="Payment Page/checkout-section-shipping+payment.png" alt="Shipping Methods & Payment Options"> <br>
 Here, the person will be able to choose how they would like their shipping method. Changing the method will change the price in the cart. The person would also be able to choose a payment method (in this case, it's just in full or in two installments"
 <br>
 <br>
 
 ### Card Information
-<img src="checkout-section-card-information.png" alt="Card Information"> <br>
+<img src="Payment Page/checkout-section-card-information.png" alt="Card Information"> <br>
 In this section of the page, the buyer can enter their card information
 <br>
 <br>
 
 #### Card Information Errors
-<img src="checkout-section-card-information-errors.png" alt="Card Information Errors"> <br>
+<img src="Payment Page/checkout-section-card-information-errors.png" alt="Card Information Errors"> <br>
 Errors such as these will appear if the buyer tries to enter invalid information (no errors are shown for the card number, but the input does not allow any value other than numbers to be typed). Any errors will prevent the form from submitting.
 <br>
 <br>
 
 ### Payment Success
-<img src="checkout-section-payment-success.png" alt="Success"> <br>
+<img src="Payment Page/checkout-section-payment-success.png" alt="Success"> <br>
 On success, there will be a success message displayed at the bottom of the page (in this prototype, there is no payment confirmation, so these payments do not go through as of yet)
 <br>
 <br>
@@ -208,25 +208,25 @@ On success, there will be a success message displayed at the bottom of the page 
 The Contact page will be used if anyone has any questions <br>
 
 ### Contact Form:
-<img src="contact-section.png" alt="Contact Form"> <br>
+<img src="Contact Page/contact-section.png" alt="Contact Form"> <br>
 If the visitor has any questions, they can enter their name, the email they want to be contacted at, and their message
 <br>
 <br>
 
 ### Contact Form Errors:
-<img src="contact-section-errors.png" alt="Contact Errors"> <br>
+<img src="Contact Page/contact-section-errors.png" alt="Contact Errors"> <br>
 If the user enters wrong information (such as numbers in the name or an invalid email format), there will be errors. The form will be unable to be submitted until each section is filled in correctly
 <br>
 <br>
 
 ### Form Success:
-<img src="contact-section-success.png" alt="Success"> <br>
+<img src="Contact Page/contact-section-success.png" alt="Success"> <br>
 When the user successfully inserts the prompted information, there will be a success message confirming that their query has been sent
 <br>
 <br>
 
 ### Email:
-<img src="contact-confirmation-email.png" alt="Email Confirmation"> <br>
+<img src="Contact Page/contact-confirmation-email.png" alt="Email Confirmation"> <br>
 Whenever a user submits the contact form, the person responsible for handling queries will receive an email stating that someone has a question
 <br>
 <br>
