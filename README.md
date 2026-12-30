@@ -93,7 +93,7 @@ Success message after entering valid information
 <br>
 <br>
 
-<img src="Home Page/newsletter-confirmation-email.png" alt="Email confirming success"> <br>
+<img src="newsletter-confirmation-email.png" alt="Email confirming success"> <br>
 Email that is sent showing that a person has subscribed (since this is only a prototype, this is just a basic program that confirms that forms submit correctly)
 
 
