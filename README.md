@@ -99,24 +99,24 @@ Email that is sent showing that a person has subscribed (since this is only a pr
 
 
 ## About Page (Screen size at 67% for better viewability):
-<img src="about-section.png" alt="About Page"> <br>
+<img src="About Page/about-section.png" alt="About Page"> <br>
 The About page can have a deeper description of the cookbook, the background or inspiration of the cookbook, and the vison/mission of the cookbook <br>
 You can also add descriptions of the team members so website viewers can get to know the people behind it <br>
 Pressing the 'Read More' button opens a popup that has a different picture and a more in-depth description of each person (each popup has a different picture and description)
 <br>
 <br>
 
-<img src="about-section-popup1.png" alt="Person 1's Description"> <br>
+<img src="About Page/about-section-popup1.png" alt="Person 1's Description"> <br>
 Person 1's description
 <br>
 <br>
 
-<img src="about-section-popup2.png" alt="Person 2's Description"> <br>
+<img src="About Page/about-section-popup2.png" alt="Person 2's Description"> <br>
 Person 2's biography
 <br>
 <br>
 
-<img src="about-section-popup3.png" alt="Person 3's Description"> <br>
+<img src="About Page/about-section-popup3.png" alt="Person 3's Description"> <br>
 Person 3's description
 
 ## Recipes Page:
