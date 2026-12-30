@@ -297,9 +297,9 @@ The 'Terms & Conditions' page also, if it's needed (it is located at the bottom 
 <br>
 
 ## Page Not Found:
-<img src="page-not-found.png" alt="Page not Found"> <br>
-<img src="page-not-found2.png" alt="Page not Found"> <br>
-<img src="page-not-found3.png" alt="Page not Found"> <br>
+<img src="Page Not Found/page-not-found.png" alt="Page not Found"> <br>
+<img src="Page Not Found/page-not-found2.png" alt="Page not Found"> <br>
+<img src="Page Not Found/page-not-found3.png" alt="Page not Found"> <br>
 The 'Page Not Found' page will display if the visitor types something in the search bar that does not exist on the site. They can leave by pressing the 'Return to Home' button or clicking any other page on the Navigation Bar or Footer (i was inspired to add cats because Amazon's 404 page shows their work pets)
 <br>
 <br>
