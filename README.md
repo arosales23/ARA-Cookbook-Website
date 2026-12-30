@@ -243,17 +243,32 @@ If the user presses 'View Recipe', they will be taken to the 'Recipes' page. The
 <br>
 <br>
 
-## FAQ Page:
+## FAQ Page (Screen size at 50%):
+<img src="faq.png" alt="FAQ Page"> <br>
+This page is located in the footer as of now. Here, visitors can check if there are already answers to questions they potentially have
+<br>
+<br>
 
+## Privacy Policy Page (Screen size at 50%):
+<img src="privacy-policy.png" alt="Privacy Policy"> <br>
+If it's needed, there can be a 'Privacy Policy' page (it is also located in the footer)
+<br>
+<br>
 
-## Privacy Policy Page:
-
-
-## Terms & Conditions Page:
-
+## Terms & Conditions Page (Screen size at 50%):
+<img src="terms&conditions.png" alt="Terms & Conditions Page">
+The 'Terms & Conditions' page also, if it's needed (it is located at the bottom in the footer as well)
+<br>
+<br>
 
 ## Page Not Found:
-
+<img src="page-not-found.png" alt="Page not Found"> <br>
+<img src="page-not-found2.png" alt="Page not Found"> <br>
+<img src="page-not-found3.png" alt="Page not Found"> <br>
+The 'Page Not Found' page will display if the visitor types something in the search bar that does not exist on the site. They can leave by pressing the 'Return to Home' button or clicking any other page on the Navigation Bar or Footer (i was inspired to add cats because Amazon's 404 page shows their work pets)
+<br>
+<br>
 
 ## Footer Social Media Links:
-
+https://github.com/user-attachments/assets/55bff98d-a63e-400a-a855-1d6a40793cf2 <br>
+At the bottom of the page, in the footer area, you can choose which social media websites, if any, you would like people to visit
