@@ -130,7 +130,7 @@ Here is the top of the page where one can search for recipes in the search bar, 
 <br>
 
 ### List of Recipes:
-<img src="Recipes Pages/recipes-section-recipes-list.png" alt="List of Recipes"> <br>
+<img src="Recipes Page/recipes-section-recipes-list.png" alt="List of Recipes"> <br>
 Here is a row of recipes. Each row has three recipes. This site has 25 sample recipes
 <br>
 <br>
