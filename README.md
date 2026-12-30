@@ -36,40 +36,40 @@ The footer includes functional social media links and leads to the FAQ, Privacy 
 ## Home Page:
 
 ### Hero Section:
-<img src="home-hero-section.png" alt="Hero Section"> <br>
+<img src="Home Page/home-hero-section.png" alt="Hero Section"> <br>
 The Hero section includes the name of the Cookbook and a tagline/slogan. The 'View Recipes' button will lead the user to the Recipes page.
 <br> 
 <br>
 
 ### Welcome Section:
-<img src="home-welcome-section.png" alt="Welcome Section"> <br>
+<img src="Home Page/home-welcome-section.png" alt="Welcome Section"> <br>
 The Welcome section could include a brief description of the Cookbook, the background of the cookbook, the people behind it, or whatever else comes to mind. It can be as long or as short as desired
 <br>
 <br>
 
 ### Features Section:
-<img src="home-features-section.png" alt="Features Section"> <br>
+<img src="Home Page/home-features-section.png" alt="Features Section"> <br>
 The Features section includes points that describe what makes this cookbook different than the others, or just simply what makes it special.
 <br>
 <br>
 
 ### Reviews Section (Screen size at 75% to increase visibility):
-<img src="home-reviews-section.png" alt="Reviews Section"> <br>
+<img src="Home Page/home-reviews-section.png" alt="Reviews Section"> <br>
 A reader of the cookbook can enter a review if they would like to rate the book
 <br>
 <br>
 
-<img src="home-review-section-input.png" alt="Entering information into review form"> <br>
+<img src="Home Page/home-review-section-input.png" alt="Entering information into review form"> <br>
 The user puts in their information
 <br>
 <br>
 
-<img src="home-review-section-success.png" alt="Success message after entering information"> <br>
+<img src="Home Page/home-review-section-success.png" alt="Success message after entering information"> <br>
 The form displays a success message after the user enters their information
 <br>
 <br>
 
-<img src="home-review-section-success-scroll.png" alt="The review now appears in the carousel"> <br>
+<img src="Home Page/home-review-section-success-scroll.png" alt="The review now appears in the carousel"> <br>
 The review now appears at the top of the section in the carousel
 <br>
 <br>
@@ -78,22 +78,22 @@ https://github.com/user-attachments/assets/6dff16f0-02aa-47ab-bc02-0a2b914e748c 
 The top section is a carousel that scrolls automatically after 5 seconds (since this is only local code, the test review will disappear and only preloaded reviews will remain after a session refresh)
 
 ### Newsletter Section:
-<img src="home-newsletter-section.png" alt="Newsletter Section"> <br>
+<img src="Home Page/home-newsletter-section.png" alt="Newsletter Section"> <br>
 Here, a user can decide to opt in to a newsletter (if you have or would like to have one)
 <br>
 <br>
 
-<img src="home-newsletter-section-input.png" alt="Inputting information into the newsletter section"> <br>
+<img src="Home Page/home-newsletter-section-input.png" alt="Inputting information into the newsletter section"> <br>
 A user inputs their email address to subscribe
 <br>
 <br>
 
-<img src="home-newsletter-section-input-success.png" alt="Success after pressing submit button"> <br>
+<img src="Home Page/home-newsletter-section-input-success.png" alt="Success after pressing submit button"> <br>
 Success message after entering valid information
 <br>
 <br>
 
-<img src="newsletter-confirmation-email.png" alt="Email confirming success"> <br>
+<img src="Home Page/newsletter-confirmation-email.png" alt="Email confirming success"> <br>
 Email that is sent showing that a person has subscribed (since this is only a prototype, this is just a basic program that confirms that forms submit correctly)
 
 
