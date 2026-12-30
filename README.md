@@ -30,7 +30,7 @@ You can also decide if you would like to change the positions of content on each
 So far, the only pages in the navigation bar are the Home, About, Recipes, Location, Shop, Payment, Contact, and Settings pages
 
 ## Footer:
-<img src="footer-section.png" alt="Footer Section"> <br>
+<img src="Footer Section/footer-section.png" alt="Footer Section"> <br>
 The footer includes functional social media links and leads to the FAQ, Privacy Policy, and Terms & Conditions pages, along with a Copyright tag
 
 ## Home Page:
