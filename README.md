@@ -232,27 +232,27 @@ Whenever a user submits the contact form, the person responsible for handling qu
 <br>
 
 ## Settings (Screen size at 50% to view all content):
-<img src="settings.png" alt="Settings Page"> <br>
+<img src="Settings/settings.png" alt="Settings Page"> <br>
 
 ### Themes:
-<img src="settings-themes.png" alt="Theme Selection"> <br>
+<img src="Settings/settings-themes.png" alt="Theme Selection"> <br>
 The visitor will be able to change how they want the site to be displayed on their end
 <br>
 <br>
 
-<img src="settings-theme-dark.png" alt="Dark Mode"> <br>
-<img src="settings-theme-warm.png" alt="Warm"> <br>
-<img src="settings-theme-cool.png" alt="Cool"> <br>
-<img src="settings-theme-highcontrast.png" alt="High Contrast"> <br>
-<img src="settings-theme-sepia.png" alt="sepia"> <br>
+<img src="Settings/settings-theme-dark.png" alt="Dark Mode"> <br>
+<img src="Settings/settings-theme-warm.png" alt="Warm"> <br>
+<img src="Settings/settings-theme-cool.png" alt="Cool"> <br>
+<img src="Settings/settings-theme-highcontrast.png" alt="High Contrast"> <br>
+<img src="Settings/settings-theme-sepia.png" alt="sepia"> <br>
 <br>
 
 ### Text Size:
 The user would also be able to change their text size (medium is the default)
 <br>
 <br>
-<img src="settings-text-small.png" alt="Small Text"> <br>
-<img src="settings-text-large.png" alt="Large Text"> <br>
+<img src="Settings/settings-text-small.png" alt="Small Text"> <br>
+<img src="Settings/settings-text-large.png" alt="Large Text"> <br>
 <br>
 
 ### Reduce Motion:
@@ -261,37 +261,37 @@ Checking the 'Reduce Motion' checkmark will turn off animations throughout the s
 <br>
 
 ### Favorite Recipes:
-<img src="settings-favorite-recipes.png" alt="Favorites Section"> <br>
+<img src="Settings/settings-favorite-recipes.png" alt="Favorites Section"> <br>
 The user's favorited recipes will show up here (this function will also be heavily dependent on how/if you want the 'Recipes' page
 <br>
 <br>
 
 #### Remove Favorite:
-<img src="settings-favorite-recipes-popup.png" alt="Removing Favorite"> <br>
+<img src="Settings/settings-favorite-recipes-popup.png" alt="Removing Favorite"> <br>
 If the user wants to unfavorite a recipe, pressing 'Remove' will show a popup to confirm removal. Pressing remove again will remove the recipe from favorites
 <br>
 <br>
 
 #### Viewing Favorites:
-<img src="settings-favorite-recipes-view.png" alt="Viewing Favorites"> <br>
+<img src="Settings/settings-favorite-recipes-view.png" alt="Viewing Favorites"> <br>
 If the user presses 'View Recipe', they will be taken to the 'Recipes' page. Then, the site will auto-scroll to the recipe and highlight it so the user can find it easily
 <br>
 <br>
 
 ## FAQ Page (Screen size at 50%):
-<img src="faq.png" alt="FAQ Page"> <br>
+<img src="Footer Section/faq.png" alt="FAQ Page"> <br>
 This page is located in the footer as of now. Here, visitors can check if there are already answers to questions they potentially have
 <br>
 <br>
 
 ## Privacy Policy Page (Screen size at 50%):
-<img src="privacy-policy.png" alt="Privacy Policy"> <br>
+<img src="Footer Section/privacy-policy.png" alt="Privacy Policy"> <br>
 If it's needed, there can be a 'Privacy Policy' page (it is also located in the footer)
 <br>
 <br>
 
 ## Terms & Conditions Page (Screen size at 50%):
-<img src="terms&conditions.png" alt="Terms & Conditions Page">
+<img src="Footer Section/terms&conditions.png" alt="Terms & Conditions Page">
 The 'Terms & Conditions' page also, if it's needed (it is located at the bottom in the footer as well)
 <br>
 <br>
