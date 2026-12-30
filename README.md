@@ -2,7 +2,7 @@
 
 ## Overview
 Quick disclaimer: this whole website can change as you see fit. Please let me know what you would like changed. Feel free to be as picky as you like (especially with the colors). This is also being run locally, so depending on what you want on the page, some things may need to be changed for the online version. <br>
-I don't know how long this link works for, but this should allow you to visit the site to review it yourself:
+I don't know how long this link works for, but this should allow you to visit the site to review it yourself: <br>
 https://jm4ttc0f-5173.use2.devtunnels.ms/
 
 ## Pages:
