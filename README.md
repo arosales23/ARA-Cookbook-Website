@@ -120,7 +120,42 @@ Person 2's biography
 Person 3's description
 
 ## Recipes Page:
+*This entire page's existence will depend on how you want it, if you even want. In some cookbook sites, they have some of their recipes displayed on a page while still selling cookbooks. I'm not entirely sure how it would work, so here is a page inspired by other websites*
+<br>
 
+### Top of Recipes Page:
+<img src="recipes-section.png" alt="Recipes Page"> <br>
+Here is the top of the page where one can search for recipes in the search bar, use filters, and scroll through the recipes
+<br>
+<br>
+
+### List of Recipes:
+<img src="recipes-section-recipes-list.png" alt="List of Recipes"> <br>
+Here is a row of recipes. Each row has three recipes. This site has 25 sample recipes
+<br>
+<br>
+
+### Favorite Recipe:
+<img src="recipes-section-favorite-recipe.png" alt="Favorite Recipes">
+By pressing the star at the top left corner of each recipe, they will go into another page that will display all favorite recipes
+<br>
+<br>
+
+### Recipe Search - Did You Mean:
+<img src="recipes-section-search-dym.png" alt="Did You Mean"> <br>
+Using the search bar and mistyping something can still lead to what the user was looking for
+
+### Recipe Search - Search Suggestions:
+<img src="recipes-section-search-suggestions.png" alt="Search Suggestions"> <br>
+If one types something in the search bar, there may be suggestions displayed that are close to what the person might be searching for
+<br>
+<br>
+
+### View Recipe
+<img src="recipes-section-view-recipe-popup.png" alt="View Recipe"> <br>
+Clicking the 'View Recipe' button will display a popup that will have the title of the dish, ingredients, and instructions of how to prepare it
+<br>
+<br>
 
 ## Location Page (Screen size at 75% for better visibility):
 <img src="location-sectionpng.png" alt="Location Page"> <br>
